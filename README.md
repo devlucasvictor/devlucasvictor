@@ -1,62 +1,35 @@
-# Olá, eu sou o Lucas Victor! 👋
+# Hi, I'm Lucas Victor
 
-🌐 **[devlucas.pro](https://devlucas.pro)** — Meu portfólio completo com projetos, serviços e contato.
+Media buyer and AI video producer. I run paid media for businesses through my agency, **[Basalto Ads](https://basaltoads.com.br)**, and I build the pieces behind the campaigns myself: landing pages, conversion tracking, CRMs and dashboards.
 
-Sou **desenvolvedor Full-Stack** e dono de uma **software house em London, UK** 🇬🇧. Trabalho criando soluções digitais sob demanda — de aplicativos mobile a sistemas web completos — com foco em qualidade, performance e experiência do usuário.
+Remote from Brazil (UTC-3).
 
-Tenho experiência sólida com **React Native, React, .NET/C#, Python, Flask, TypeScript e Node.js**, e estou sempre buscando evoluir e entregar projetos que fazem a diferença.
+## What I do
 
-📌 *Confira meu portfólio completo com projetos, serviços e contato em [devlucas.pro](https://devlucas.pro)*
+- **Paid media:** Meta Ads and Google Ads, from launch to testing to scaling.
+- **Tracking:** Google Tag Manager (web and server), Meta Conversions API, offline conversions.
+- **AI video:** ad creative and short-form video generated and edited with AI tools. Before paid media I spent four years producing performance ad creative for US brands such as AG1, SHOKZ and Leica.
+- **Software:** the agency's own lead CRM, a client tracking dashboard, landing pages and internal tools, built with TypeScript, Next.js, Python and PostgreSQL.
 
----
+Video portfolio: **[basaltoads.com.br/work](https://basaltoads.com.br/work/)**
 
-## 🔧 Tech Stack
+## Selected builds
 
-![React Native](https://img.shields.io/badge/React_Native-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![C#](https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=csharp&logoColor=white)
-![.NET](https://img.shields.io/badge/.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Flask](https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white)
-![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
-![Flutter](https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+| Project | What it is | Stack |
+|---|---|---|
+| Lead CRM | WhatsApp lead intake, scoring, calendar and reports for the agency | Next.js, PostgreSQL |
+| Tracking dashboard | Ad spend, leads and sales per client in one place, with client login | Next.js, Meta and Google APIs |
+| Real estate feasibility system | Financial viability analysis for property developments | Next.js, Prisma, PostgreSQL |
+| E-commerce for social growth services | Store with PIX payments, affiliates and order automation | Node.js, PostgreSQL |
+| Remote timelapse system | Raspberry Pi camera that shoots and uploads construction timelapses | Python, Raspberry Pi |
+| AI video pipeline | Scripted video, voice and motion graphics rendered from code | Remotion, ElevenLabs |
 
----
+Most of this code belongs to clients or runs in production, so the repositories are private. Happy to walk through any of it on a call.
 
-## 📊 GitHub Stats
+## Tools
 
-<div align="center">
-  <img height="180em" src="https://streak-stats.demolab.com/?user=devlucasvictor&theme=tokyonight&hide_border=true"/>
-  <img height="180em" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=devlucasvictor&theme=tokyonight"/>
-</div>
+Meta Ads · Google Ads · GTM · Meta CAPI · TypeScript · Next.js · Node.js · Python · PostgreSQL · Remotion · Claude Code
 
----
+## Contact
 
-## 🚀 O que estou fazendo agora
-
-- 📱 Desenvolvendo **aplicativos mobile** com React Native e Flutter
-- 💻 Criando **sistemas web sob demanda** para clientes da minha software house
-- 🌐 Realizando **projetos freelance** via Workana e outras plataformas
-- 📚 Estudando e aprimorando minhas habilidades em arquitetura de software e cloud
-
----
-
-## 📫 Contato
-
-[![Website](https://img.shields.io/badge/Website-devlucas.pro-4285F4?style=for-the-badge&logo=google--chrome&logoColor=white)](https://devlucas.pro)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/lucasvictor-dev/)
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:dev.lucasvictor@gmail.com)
-
----
-
-<div align="center">
-
-*"Transformando ideias em soluções digitais."*
-
-![Profile Views](https://komarev.com/ghpvc/?username=devlucasvictor&color=blueviolet&style=flat-square)
-
-</div>
+[LinkedIn](https://www.linkedin.com/in/lucasvictor-dev/) · [Basalto Ads](https://basaltoads.com.br) · dev.lucasvictor@gmail.com
